@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=ASUS Aura Control
+Comment=Control ASUS laptop keyboard RGB lighting
+Exec=quickshell -c asus-rgb
+Icon=preferences-desktop
+Terminal=false
+Categories=Settings;HardwareSettings;
+StartupNotify=false
