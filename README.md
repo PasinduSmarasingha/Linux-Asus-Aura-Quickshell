@@ -38,8 +38,11 @@ ASUS Aura Control provides a graphical way to manage supported ASUS keyboard lig
 
 <p align="center">
   <img src="assets/screenshots/main-window.png" width="48%" alt="ASUS Aura Control main interface"/>
+</p>
+<p align="center">
   <img src="assets/screenshots/effects.png" width="48%" alt="Lighting effects interface"/>
 </p>
+
 
 
 ## 🛠️ Built With
